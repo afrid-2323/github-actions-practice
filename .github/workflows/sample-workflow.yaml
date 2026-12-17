@@ -1,3 +1,13 @@
+name: Jobs Demo
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
   first-job:
     runs-on: ubuntu-latest
 
@@ -10,3 +20,10 @@
 
       - name: Fourth Step
         run: echo "I am learning GitHub Actions"
+
+  second-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Third Step
+        run: echo "This is my second job"
